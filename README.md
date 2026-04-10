@@ -6,6 +6,7 @@ A curated list of awesome neural radiance fields papers, inspired by [awesome-co
 #### [Want to help maintain the list?](https://github.com/awesome-NeRF/awesome-NeRF/issues/108#issuecomment-1350732470)
 
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=awesome-NeRF_awesome-NeRF) - Follow developers on GitHub and get a feed of what they star and build.
 ## Table of Contents
 
 - [Survey](#survey)
