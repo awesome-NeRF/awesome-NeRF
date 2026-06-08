@@ -306,5 +306,7 @@ A curated list of awesome neural radiance fields papers, inspired by [awesome-co
 #### Libraries
 - [Visu3d](https://github.com/google-research/visu3d), [@google](https://github.com/google-research), 2022
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 ## License
 MIT
