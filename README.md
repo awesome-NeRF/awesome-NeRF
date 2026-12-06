@@ -305,6 +305,7 @@ A curated list of awesome neural radiance fields papers, inspired by [awesome-co
 
 #### Libraries
 - [Visu3d](https://github.com/google-research/visu3d), [@google](https://github.com/google-research), 2022
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free remote MCP server for querying NeRF and 3D vision preprints on arXiv.
 
 ## License
 MIT
