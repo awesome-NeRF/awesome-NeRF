@@ -211,7 +211,7 @@ A curated list of awesome neural radiance fields papers, inspired by [awesome-co
 <details open>
 <summary>Retrieval</summary>
 
-- [Retri3D: 3D Neural Graphics Representation Retrieval](https://gavinguan95.github.io/Retri3D/), Guan et al., ICLR 2025 (**Spotlight**) | [github](https://github.com/GavinGuan95/Retri3DCode) | [bibtex](./citations/retri3d.txt)
+- [Retri3D: 3D Neural Graphics Representation Retrieval](https://openreview.net/forum?id=q3EbOXb4y1), Guan et al., ICLR 2025 (**Spotlight**) | [github](https://github.com/GavinGuan95/Retri3DCode) | [bibtex](./citations/retri3d.txt)
 </details>
 
 
